@@ -26,13 +26,13 @@ NLP_Project/
 
 ## 📸 Screenshots
 
-![Upload Screen](assets/upload_screen.png)
+[![Upload Screen](assets/upload_screen.png)](assets/upload_screen.png)
 *Upload an image of an ancient inscription.*
 
-![Analysis Dashboard](assets/analysis_dashboard.png)
+[![Analysis Dashboard](assets/analysis_dashboard.png)](assets/analysis_dashboard.png)
 *Interactive dashboard with bounding boxes and predictions.*
 
-![Detailed Report](assets/detailed_report.png)
+[![Detailed Report](assets/detailed_report.png)](assets/detailed_report.png)
 *Exportable detailed research report.*
 
 ## 🚀 Quick Start
