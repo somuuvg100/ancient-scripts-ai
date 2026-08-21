@@ -29,8 +29,14 @@ NLP_Project/
 <img width="1708" height="816" alt="Screenshot 2026-08-21 183415" src="https://github.com/user-attachments/assets/5be396be-fd29-4ac0-800f-9c9ca85bd2a0" />
 *Upload an image of an ancient inscription.*
 
+
+
+
 <img width="1768" height="867" alt="Screenshot 2026-08-21 183829" src="https://github.com/user-attachments/assets/fa9aea6b-7051-4dec-b146-259eb8d36b28" />
 *Interactive dashboard with bounding boxes and predictions.*
+
+
+
 
 <img width="823" height="754" alt="Screenshot 2026-08-21 183856" src="https://github.com/user-attachments/assets/e1a4e8fd-3d67-4198-9872-271f623e4244" />
 *Exportable detailed research report.*
